@@ -1,0 +1,101 @@
+/* --- Global Styles & Variables --- */
+:root {
+    --primary-color: #0077b6;
+    --secondary-color: #f0f8ff;
+    --text-color: #333;
+    --bg-color: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding-left: 80px; /* Make space for the collapsed sidebar */
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+main.content {
+    padding: 2rem 4rem;
+}
+
+/* --- Hero Section (Home Page) Styles --- */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    color: var(--primary-color);
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.cta-button:hover {
+    background-color: #005a8d;
+}
+
+/* --- Generic Content Page Styles (About/Contact) --- */
+.content-page {
+    max-width: 800px;
+}
+
+.content-page h2, #thankYouMessage h3 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    border-bottom: 3px solid var(--secondary-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* --- Form Styles --- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input, form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+form button {
+    padding: 15px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+form button:hover {
+    background-color: #005a8d;
+}
+
+
+.message-recap {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: var(--secondary-color);
+    border-left: 5px solid var(--primary-color);
+}
